@@ -1,0 +1,5 @@
+<template>
+  <section class="hero compact-hero"><div class="eyebrow">SERVICE GUIDE</div><h1>办理说明</h1><p>了解预约条件、材料准备方式和后续处理流程。</p></section>
+  <section class="guide-grid"><article class="card guide-card"><span class="guide-index">01</span><h2>准备材料</h2><p>已注册车辆请准备上一年度交强险或商业险保单。非粤T车辆还需要提交中山市居民身份证、居住证等属地证明。新车未注册车辆按系统提示上传购车或属地材料。</p></article><article class="card guide-card"><span class="guide-index">02</span><h2>提交预约</h2><p>填写投保人、手机号、车辆使用性质、车辆类型和投保人类型，勾选信息收集告知并提交。每日预约截止时间默认为16:00，超时申请顺延到下一个工作日。</p></article><article class="card guide-card"><span class="guide-index">03</span><h2>跟进处理</h2><p>协会会先审核资料，再将通过审核的工单分派给保险公司。资料不足时，系统会显示补充材料状态，投保人可以使用预约编号和手机号查询进度。</p></article><article class="card guide-card"><span class="guide-index">04</span><h2>承保结果</h2><p>保险公司会回传处理中、承保成功或不予承保等结果。承保成功后，保单号、保费和保险期限会在预约详情中展示。</p></article></section>
+  <section class="card guide-notice"><h2>预约规则</h2><div class="rules"><div><strong>年度预约上限</strong><span>同一投保人每年默认最多 3 次</span></div><div><strong>查询条件</strong><span>预约编号与投保人手机号双重匹配</span></div><div><strong>承保范围</strong><span>中山市属地车辆交通事故责任强制保险预约</span></div></div></section>
+</template>

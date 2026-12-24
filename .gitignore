@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+build/
+coverage/
+.vite/
+
+# Local runtime data and generated uploads
+server/data/state.json
+server/data/state.json.tmp
+server/data/*.db
+server/data/*.db-*
+server/data/uploads/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Logs and OS/editor files
+.logs/
+*.log
+.DS_Store
